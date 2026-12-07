@@ -1,0 +1,514 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Special Elite", system-ui;
+}
+
+body {
+    background-image: url('assets/background.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: white;
+}
+
+main {
+    background-color: #3a192dc3;
+    margin: 10px 15px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+
+/* Styles the nav bar across all pages */
+#smallNavbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 20px;
+    background-color: #160e13e4;
+}
+
+.Navlink {
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#smallNavbar div a {
+    margin: 10px;
+    text-decoration: none;
+    font-size: large;
+    text-align: center;
+    color: #e3a25c;
+}
+
+#smallNavbar div a:hover {
+    color: #8a561f;
+}
+
+#smallNavbar div img {
+    width: 75px;
+    height: 75px;
+    flex-shrink: 0;
+    border-radius: 80px;
+    object-fit: cover;
+    margin: 10px;
+}
+
+@media (max-width: 682px) {
+    #smallNavbar {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #smallNavbar div a {
+        margin: 8px;
+        font-size: 1em;
+    }
+
+}
+
+@media (min-width: 768px) {
+    #smallNavbar {
+        display: none;
+    }
+}
+
+@media (min-width: 768px) {
+    #largeNavbar {
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        padding: 15px 25px 30px;
+        margin-bottom: 30px;
+        background-color: #160e13e4;
+    }
+
+    #largeNavbar div {
+        width: 30%;
+        max-width: 60%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #largeNavbar div a {
+        margin: 10px;
+        text-decoration: none;
+        font-size: x-large;
+        text-align: center;
+        color: #e3a25c;
+    }
+
+    #largeNavbar div a:hover {
+        color: #8a561f;
+    }
+
+    #largeNavbar div img {
+        width: 125px;
+        height: 125px;
+        flex-shrink: 0;
+        border-radius: 80px;
+        object-fit: cover;
+    }
+}
+
+@media (max-width: 768px) {
+    #largeNavbar {
+        display: none;
+    }
+}
+
+
+/* Styles the banner img on the Home page */
+main .homebanner {
+    display: block;
+    margin: 0 auto;
+    max-width: 90%;
+    height: auto;
+}
+
+.homebanner {
+    position: relative;
+    display: inline-block;
+}
+
+.homebanner img {
+    display: block;
+    margin: 0 auto;
+    max-width: 90%;
+    height: auto;
+}
+
+.homebanner h1 {
+    font-family: "Hurricane", cursive;
+    text-align: center;
+    font-weight: lighter;
+    font-size: 2.5em;
+}
+
+@media (min-width: 768px) {
+
+    .homebanner h1 {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        /*centers h1 in the middle of the img*/
+        font-size: 3.5em;
+        font-weight: lighter;
+        text-align: center;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        /* Improves readability */
+    }
+}
+
+
+/* Styles the main content on the home page */
+main .HomeCont {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 15px 10px;
+}
+
+.landingImg {
+    flex: 1;
+    max-width: 20em;
+    min-width: 0;
+}
+
+.landingImg img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.landingText {
+    flex: 1;
+    max-width: 20em;
+    text-align: center;
+}
+
+/* Styles both the img and form on the Contact page */
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin: 10px 25px;
+}
+
+@media (min-width: 900px) {
+    .container {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+
+}
+
+.formContainer {
+    width: 50em;
+    max-width: 100%;
+    border-radius: 5px;
+    padding: 20px;
+}
+
+/* Styles the img itself on the Contact page */
+@media (max-width: 900px) {
+    .formImg {
+        display: flex;
+        justify-content: center;
+        width: 0;
+        min-width: 100%;
+        height: auto;
+    }
+
+}
+
+.formImg img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Styles the form itself on the Contact page */
+
+.formInput,
+.formTextarea {
+    display: flex;
+    flex-flow: column nowrap;
+    margin: 6px;
+}
+
+.formTextarea textarea {
+    resize: vertical;
+    max-width: 100%;
+}
+
+input[type=text],
+input[type=email],
+input[type=tel] {
+    width: 65%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    resize: vertical;
+}
+
+input[type=submit] {
+    background-color: #0468aa;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type=submit]:hover {
+    background-color: #456ea0;
+}
+
+
+/* Styles the content in the Services page */
+
+.MainCont {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.serviceSec,
+.eventSec {
+    max-width: 75%;
+    border-radius: 5px;
+    padding: 8px;
+    margin: 15px 0;
+}
+
+.eventType,
+.serviceType {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 10px;
+    border-bottom: 2px solid rgb(255, 255, 255);
+}
+
+.serviceSec aside {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    max-width: 80%;
+    gap: 20px;
+    margin: 15px 10px;
+}
+
+.serviceSec aside a {
+    text-decoration: none;
+    color: #e3a25c;
+}
+
+.serviceSec aside a:hover {
+    color: #8a561f;
+}
+
+.serviceSec aside div {
+    flex: 1;
+    max-width: 12em;
+    min-width: 0;
+}
+
+.serviceSec aside div img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+
+}
+
+/* Styles the gallery page */
+.gallerySec {
+    max-width: 100%;
+    border-radius: 5px;
+    padding: 25px;
+    margin: 15px 0;
+}
+
+.gallerySec h1 {
+    border-bottom: 2px solid rgb(255, 255, 255);
+}
+
+.gallerySec aside {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    max-width: 90%;
+    gap: 20px;
+    margin: 15px 10px;
+}
+
+.gallerySec aside div {
+    flex: 1;
+    max-width: 12em;
+    min-width: 0;
+}
+
+.gallerySec aside div img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+
+}
+
+/* Styles about me page */
+
+main .aboutCont {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 15px 10px;
+}
+
+@media (min-width: 974px) {
+    main .aboutCont {
+        display: flex;
+        flex-direction: row;
+    }
+}
+
+.aboutImg {
+    flex: 1;
+    max-width: 30em;
+    min-width: 0;
+}
+
+.aboutImg img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.aboutText {
+    flex: 1;
+    max-width: 30em;
+    font-size: x-large;
+    text-align: center;
+}
+
+/* Styles the footer across all pages */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin: 25px 10px;
+}
+
+#socialFooter {
+    text-align: center;
+    font-size: x-large;
+    margin: 15px;
+}
+
+#socialFooter a {
+    text-decoration: none;
+    color: #e3a25c;
+}
+
+#socialFooter a:hover {
+    color: #8a561f;
+}
+
+footer h2 {
+    font-size: medium;
+    font-weight: lighter;
+}
+
+.back-to-top {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 4px 6px;
+    border-radius: 6px;
+    font-family: sans-serif;
+    font-size: 14px;
+}
+
+.back-to-top:hover {
+    background-color: #555;
+}
+
+/* Styles the FAQ accordion page */
+
+.AccordionContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Accordion {
+    border: 1px solid grey;
+    border-radius: 7px;
+    overflow: hidden;
+    width: 70%;
+    font-size: larger;
+}
+
+.Accordion details {
+    min-height: 25px;
+    border-bottom: 1px solid grey;
+}
+
+.Accordion details:last-child {
+    border-bottom: none;
+}
+
+.Accordion details div {
+    width: 100%;
+    border-top: 1px solid rgb(188, 188, 188);
+}
+
+.Accordion details>* {
+    padding: 10px;
+}
+
+.Accordion details:open summary {
+    background-color: rgba(113, 66, 110, 0.208);
+}
+
+/* smooth transition */
+:root {
+    interpolate-size: allow-keywords;
+}
+
+details::details-content {
+    block-size: 0;
+    opacity: 0;
+    transition-property: block-size, content-visibility, opacity;
+    transition-duration: .3s;
+    transition-behavior: allow-discrete;
+}
+
+details[open]::details-content {
+    opacity: 1;
+    block-size: auto;
+    block-size: calc-size(auto, size);
+}
