@@ -1,0 +1,227 @@
+ * {
+     padding: 0px;
+     margin: 0px;
+ }
+
+ body {
+     font-family: "DynaPuff", system-ui;
+ }
+
+
+ .brand-color {
+     background-color: #0061af;
+ }
+
+ /* Spaces and Align the nav bar */
+ nav {
+     margin: 0px 0px 40px 0px;
+     height: 70px;
+     top: 0;
+     z-index: 1000;
+     position: sticky;
+ }
+
+ /* Spaces and Style everything in Navbar besides logo */
+ #Nav-Links {
+     font-size: 24px;
+     padding: 0px 15px 0px 0px;
+     color: #ffffff;
+     text-align: left;
+
+ }
+
+ /* Spaces and Styles the Tools in the NavBar */
+ #Nav-Tools {
+     font-size: 14px;
+     padding: 0px 15px 0px 0px;
+     color: #ffffff;
+     float: right;
+ }
+
+ /* #Nav-Tools:hover i,p:nth-child(1) {
+     color: #cccc;
+     cursor: pointer;
+ } */
+
+ /* Spaces and Styles Links in the NavBar */
+ #Nav-Links a {
+     /* text-align: left; */
+     display: inline-block;
+     margin: 21px 15px;
+     text-decoration: none;
+     color: #ffffff;
+ }
+
+ #Nav-Links a:hover {
+     color: #cccc;
+     text-decoration: underline;
+     cursor: pointer;
+ }
+
+ /* Spaces and sizes the Company Logo */
+ .Company-logo {
+     height: 60px;
+     float: left;
+     margin: 10px 0px 10px 100px;
+ }
+
+ /* Spaces all h1 elements not including the Company Name */
+ h1:not(.product-header, .about-head) {
+     margin: 0px 0px 25px;
+     text-align: center;
+     max-width: 200px;
+     position: relative;
+     left: 42%;
+ }
+
+ /* Centers and Sizes Product Headers */
+ .product-header {
+     text-align: center;
+     font-size: 28px;
+     max-width: 200px;
+     position: relative;
+     left: 42%;
+ }
+
+ /* Produces the Product card */
+ .product {
+     position: relative;
+     width: 550px;
+     height: 100%;
+     margin: 25px auto 50px;
+     border: 1px solid black;
+     padding: 20px 50px;
+     background-color: #ffffff;
+     border-radius: 15px;
+ }
+
+ /* Floats and Spaces the product images */
+ .product-image {
+     float: right;
+     margin: 10px 10px 0 10px;
+     border-radius: 15px;
+ }
+
+ /* Spaces and sizes product text */
+ .product-description {
+     margin: 15px 0px;
+     font-size: 18px;
+ }
+
+ /* Produces "add to cart" button */
+ .product button {
+     border: none;
+     border-radius: 15px;
+     outline: 0;
+     padding: 12px;
+     margin-bottom: 15px;
+     color: white;
+     background-color: #0061AF;
+     text-align: center;
+     cursor: pointer;
+     font-size: 18px;
+ }
+
+ /* adds an opacity to button when hovered over */
+ .product button:hover {
+     opacity: 0.7;
+ }
+
+ /* Sections out the price of product */
+ .price {
+     color: #000000;
+     font-size: 22px;
+     float: right;
+     margin: 0px 150px 0px -10px;
+ }
+
+ /* Sizes the rating stars */
+ .fa-star {
+     display: inline-block !important;
+     height: 12px;
+     margin: 5px -5px 0px;
+ }
+
+ /* sizes about company image */
+ .Story-img {
+     height: 380px;
+     border-radius: 15px;
+     float: right;
+     position: relative;
+     right: -120px;
+ }
+
+ /* positions about company & credit text and image */
+ .R-story {
+     position: relative;
+     width: 1029px;
+     height: 430px;
+     margin: 25px 30px 25px 30px;
+     color: #000000;
+ }
+
+ /* positions and sizes about company text */
+ .Story-text {
+     font-size: 24px;
+     width: 475px;
+     position: relative;
+     left: 100px;
+     top: 100px;
+     margin: 20px 0px;
+ }
+
+ /* positions about company header */
+ .about-head {
+     position: relative;
+     right: -130px;
+     top: 100px;
+     font-size: 32px;
+ }
+
+ /* positions and sizes credit img */
+ .credit-img {
+     height: 380px;
+     border-radius: 20px;
+     float: right;
+     position: relative;
+     left: -450px;
+ }
+
+ /* positions and sizes credit text */
+ .credit-text {
+     font-size: 24px;
+     width: 475px;
+     position: relative;
+     right: -700px;
+     top: 100px;
+     margin: 20px 0px;
+ }
+
+ /* positions and sizes credit header */
+ .credit-head {
+     position: relative;
+     width: 200px;
+     left: 699px;
+     top: 100px;
+     font-size: 32px;
+ }
+
+ footer {
+     font-family: 'Times New Roman', Times, serif;
+     background-color: #0061AF;
+     text-align: center;
+     height: 55px;
+     padding: 10px 0px;
+ }
+
+ .fakelink {
+     margin-bottom: 4px;
+     color: #ffffff;
+     text-decoration: underline;
+ }
+
+ .fakelink:hover {
+     color: #cccc;
+     cursor: pointer;
+
+ }

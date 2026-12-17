@@ -1,0 +1,165 @@
+/* Removes base margins and padding */
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+body {
+    /* Gradient CSS generated on https://www.joshwcomeau.com/gradient-generator/ */
+    background-image: linear-gradient(45deg,
+            hsl(240deg 100% 13%) 0%,
+            hsl(253deg 100% 13%) 8%,
+            hsl(262deg 100% 12%) 17%,
+            hsl(269deg 100% 11%) 25%,
+            hsl(275deg 99% 11%) 33%,
+            hsl(281deg 96% 10%) 42%,
+            hsl(287deg 92% 10%) 50%,
+            hsl(285deg 92% 10%) 58%,
+            hsl(283deg 93% 10%) 67%,
+            hsl(281deg 93% 11%) 75%,
+            hsl(280deg 93% 11%) 83%,
+            hsl(278deg 93% 12%) 92%,
+            hsl(276deg 93% 12%) 100%);
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Styles the Header containing navbar */
+header {
+    display: flex;
+    justify-content: space-evenly;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 5px;
+    text-align: center;
+    background-color: lightblue;
+    border-radius: 5px;
+}
+
+header h1 {
+    font-size: 1em;
+    padding: 5px;
+}
+
+header h2 {
+    font-size: .7em;
+    border-top: 1.5px solid black;
+    padding: 5px;
+}
+
+/* Styles the Nav bar inside header */
+nav {
+    margin: 10px;
+    text-align: center;
+    font-size: large;
+}
+
+/* Styles the main content on every page */
+main {
+    margin: 0 auto;
+    /* Centers the main content */
+    max-width: 650px;
+}
+
+/* Styles all content in index main */
+#index-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+#index-main article {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 600px;
+    width: 90%;
+    padding: 10px 15px;
+    border-radius: 10px;
+    color: white;
+    background-color: rgba(22, 0, 26, 0.824);
+}
+
+#index-main article img {
+    width: 80%;
+    align-self: center;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* Styles all content in about main */
+#about-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+#about-main article {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 600px;
+    width: 90%;
+    padding: 10px 15px;
+    border-radius: 10px;
+    color: white;
+    background-color: rgba(22, 0, 26, 0.824);
+}
+
+#about-main article img {
+    width: 80%;
+    align-self: center;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* Styles favorites image */
+#favorites-img {
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#favorites-img img {
+    max-width: 40%;
+}
+
+
+/* Styles all content in project main */
+#project-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+#project-main article {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 600px;
+    width: 90%;
+    padding: 10px 15px;
+    border-radius: 10px;
+    color: white;
+    background-color: rgba(22, 0, 26, 0.824);
+}
+
+#project-main article img {
+    width: 80%;
+    align-self: center;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* Styles the footer on every page */
+footer {
+    margin: 10px;
+    text-align: center;
+}
