@@ -29,14 +29,16 @@ body {
 
 /* Styles the Header containing navbar */
 header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
     display: flex;
     justify-content: space-evenly;
-    max-width: 600px;
-    margin: 20px auto;
+    margin-bottom: 20px;
     padding: 5px;
     text-align: center;
     background-color: lightblue;
-    border-radius: 5px;
+    border-radius: 0 0 5px 5px;
 }
 
 header h1 {
@@ -60,106 +62,174 @@ nav {
 /* Styles the main content on every page */
 main {
     margin: 0 auto;
-    /* Centers the main content */
-    max-width: 650px;
+    max-width: 850px;
+    padding: 10px;
 }
 
 /* Styles all content in index main */
-#index-main {
+.mobile-main {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 30px;
 }
 
-#index-main article {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    max-width: 600px;
-    width: 90%;
-    padding: 10px 15px;
-    border-radius: 10px;
-    color: white;
-    background-color: rgba(22, 0, 26, 0.824);
-}
-
-#index-main article img {
-    width: 80%;
-    align-self: center;
-    margin: 10px;
-    border-radius: 10px;
-}
-
-/* Styles all content in about main */
-#about-main {
+.mobile-article {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 30px;
-}
-
-#about-main article {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
     max-width: 600px;
     width: 90%;
+    gap: 10px;
     padding: 10px 15px;
     border-radius: 10px;
     color: white;
     background-color: rgba(22, 0, 26, 0.824);
 }
 
-#about-main article img {
+.mobile-article img {
     width: 80%;
-    align-self: center;
     margin: 10px;
     border-radius: 10px;
 }
 
 /* Styles favorites image */
-#favorites-img {
+.favorites-img {
     display: flex;
     flex-flow: row wrap;
     align-items: center;
     justify-content: space-between;
 }
 
-#favorites-img img {
+.favorites-img img {
     max-width: 40%;
-}
-
-
-/* Styles all content in project main */
-#project-main {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 30px;
-}
-
-#project-main article {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    max-width: 600px;
-    width: 90%;
-    padding: 10px 15px;
-    border-radius: 10px;
-    color: white;
-    background-color: rgba(22, 0, 26, 0.824);
-}
-
-#project-main article img {
-    width: 80%;
-    align-self: center;
     margin: 10px;
     border-radius: 10px;
 }
+
+.button {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #5487ff65;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #0056b3;
+}
+
+/* .project-link {
+  display: inline-block;
+  line-height: 0;
+  overflow: hidden;
+  border-radius: 8px; 
+}
+
+.project-link img {
+  display: block;
+  width: 300px;
+  height: auto;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.project-link:hover img,
+.project-link:focus img {
+  transform: scale(1.05);
+  opacity: 0.9;
+} */
 
 /* Styles the footer on every page */
 footer {
-    margin: 10px;
+    background-color: lightblue;
+    border-radius: 5px 5px 0 0;
+    margin-top: 10px;
+    padding: 12px;
     text-align: center;
+}
+
+/* ==================================== */
+/*  Media queries for larger viewports */
+
+
+/* Media queries for index page */
+@media screen and (max-width: 768px) {
+    .desktop-article {
+        display: none;
+    }
+
+    .favorites-article {
+        display: none;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .mobile-article {
+        display: none;
+    }
+
+    .desktop-main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .desktop-article {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        width: 90%;
+        padding: 20px;
+        border-radius: 10px;
+        color: white;
+        background-color: rgba(22, 0, 26, 0.824);
+    }
+
+    .index-text {
+        width: 50%;
+        margin: 10px auto;
+        text-align: center;
+    }
+
+    .index-img img {
+        width: 90%;
+        margin: 0 0 0 30px;
+        border-radius: 10px;
+    }
+
+    .about-text {
+        width: 50%;
+        margin: 10px auto;
+        text-align: center;
+    }
+
+    .about-img {
+        width: 60%;
+        margin: 0 0 0 30px;
+        border-radius: 10px;
+    }
+
+    .about-img img {
+        width: 100%
+    }
+
+    .favorites-article {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        max-width: 600px;
+        width: 90%;
+        padding: 10px 15px;
+        border-radius: 10px;
+        color: white;
+        background-color: rgba(22, 0, 26, 0.824);
+    }
+}
+
+@media screen and (min-width: 1024px) {
+
 }
